@@ -1,0 +1,26 @@
+# CAMPUSRIDE UI stack
+
+## Aceternity UI
+
+Used in CAMPUSRIDE through local editable components/patterns:
+- Spotlight-style hero surface
+- Connected journey timeline language
+- Motion-driven card/interaction treatment
+
+Official registry is configured in `components.json` as `@aceternity`.
+
+## Magic UI
+
+Used in CAMPUSRIDE through local editable components/patterns:
+- Magic Card
+- Shimmer Button
+
+Official registry is configured in `components.json` as `@magicui`.
+
+## React Bits
+
+Used in CAMPUSRIDE through a local editable Split Text component and micro-interactions. React Bits is primarily a copy-paste component ecosystem, so the component source lives directly in this project.
+
+## Why local source?
+
+These ecosystems are designed around copying component source into the application. Keeping the components local makes the UI inspectable, editable, and presentation-safe instead of hiding the visual implementation behind a framework-specific runtime.

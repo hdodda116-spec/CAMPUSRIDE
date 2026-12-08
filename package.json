@@ -1,0 +1,12 @@
+import { motion } from 'motion/react';
+import { cn } from '../../lib/utils';
+
+// Magic UI-inspired Shimmer Button.
+export function ShimmerButton({ children, className, ...props }) {
+  return (
+    <motion.button className={cn('shimmer-button', className)} whileTap={{ scale: 0.98 }} {...props}>
+      <span className="shimmer-sheen" aria-hidden="true" />
+      <span className="shimmer-label">{children}</span>
+    </motion.button>
+  );
+}

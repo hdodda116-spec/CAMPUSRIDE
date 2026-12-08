@@ -1,0 +1,64 @@
+# CAMPUSRIDE Frontend
+
+A responsive React + Vite student transport portal for CAMPUSRIDE.
+
+## UI stack
+
+This frontend uses the three requested UI ecosystems as **component source/patterns**, which is how these libraries are distributed for React projects:
+
+- **Aceternity UI:** Spotlight-style hero treatment and timeline/interaction language. Aceternity documents its React components as copy-paste components and supports shadcn-compatible registry installation.
+- **Magic UI:** Magic Card and Shimmer Button patterns, implemented as editable local components so the Vite app stays self-contained.
+- **React Bits:** Split Text animation and motion-led micro-interactions, implemented as editable local source.
+
+The local components are in `src/components/ui/`. `components.json` also registers the official Aceternity and Magic UI shadcn registries for future component additions.
+
+## Install and run
+
+Use Node.js 20.19+.
+
+```powershell
+npm install
+npm run dev
+```
+
+Open:
+
+`http://127.0.0.1:5173`
+
+## Production build
+
+```powershell
+npm run build
+npm run preview
+```
+
+## Backend connection
+
+The frontend calls:
+
+`http://127.0.0.1:3001/api`
+
+To override it, create `.env.local`:
+
+```env
+VITE_API_BASE=http://127.0.0.1:3001/api
+```
+
+Start the C++ backend before testing login, queues, boarding, travel, fees, or updates.
+
+## Project pages
+
+- Landing
+- Public Routes
+- Sign in
+- Registration
+- Home
+- My Ride
+- Routes
+- Boarding
+- Travel & Fees
+- Updates
+- Profile
+- Settings
+
+Special transport modes are admin-controlled on the backend and are displayed to students only as resulting alerts.
